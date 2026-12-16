@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Камеры74 — монтаж видеонаблюдения в Магнитогорске и области</title>
+<meta name="description" content="Установка камер видеонаблюдения под ключ: замер бесплатно, монтаж за 1 день, гарантия 2 года. Магнитогорск и область.">
+<style>
+  :root{
+    --accent:#1a73e8; --accent-dark:#0d47a1; --dark:#0f1b2d; --gray:#f5f7fa; --text:#2b3440;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Segoe UI',Arial,sans-serif;color:var(--text);line-height:1.6;}
+  h1,h2,h3{line-height:1.25;}
+  section{padding:56px 20px;}
+  .wrap{max-width:1100px;margin:0 auto;}
+  h2{font-size:30px;margin-bottom:10px;color:var(--dark);}
+  .sub{color:#5a6675;margin-bottom:34px;}
+  .btn{display:inline-block;background:var(--accent);color:#fff;padding:15px 32px;border-radius:8px;font-size:17px;font-weight:600;text-decoration:none;transition:.2s;}
+  .btn:hover{background:var(--accent-dark);}
+  .btn-outline{background:transparent;border:2px solid #fff;color:#fff;}
+  .btn-outline:hover{background:rgba(255,255,255,.15);}
+
+  /* HEADER */
+  header{background:var(--dark);color:#fff;padding:16px 20px;position:sticky;top:0;z-index:10;}
+  .head{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+  .logo{font-size:22px;font-weight:800;}
+  .logo span{color:#4da3ff;}
+  .head a.tel{color:#fff;font-weight:700;text-decoration:none;font-size:17px;}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,#0f1b2d 60%,#16345c);color:#fff;padding:70px 20px;}
+  .hero .wrap{display:flex;gap:40px;align-items:center;flex-wrap:wrap;}
+  .hero h1{font-size:36px;margin-bottom:14px;}
+  .hero p.lead{font-size:19px;color:#cdd8e6;margin-bottom:26px;max-width:520px;}
+  .badges{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0;}
+  .badge{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);padding:10px 16px;border-radius:10px;font-size:15px;}
+  .form-card{background:#fff;color:var(--text);border-radius:14px;padding:26px;flex:1;min-width:300px;max-width:420px;box-shadow:0 10px 30px rgba(0,0,0,.3);}
+  .form-card h3{margin-bottom:6px;color:var(--dark);}
+  .form-card p{font-size:14px;color:#5a6675;margin-bottom:16px;}
+  label{display:block;font-size:14px;font-weight:600;margin:10px 0 4px;}
+  input,select{width:100%;padding:11px 12px;border:1px solid #ccd4dd;border-radius:7px;font-size:15px;font-family:inherit;}
+  .form-card .btn{width:100%;margin-top:16px;border:none;cursor:pointer;}
+
+  /* ADVANTAGES */
+  .adv{background:var(--gray);}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;}
+  .card{background:#fff;border-radius:12px;padding:22px;box-shadow:0 2px 10px rgba(0,0,0,.05);}
+  .card .ic{font-size:30px;margin-bottom:8px;}
+  .card b{color:var(--dark);}
+  .card p{font-size:14px;color:#5a6675;margin-top:6px;}
+
+  /* PRICE */
+  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+  .plan{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:26px;position:relative;}
+  .plan.hot{border:2px solid var(--accent);transform:translateY(-4px);}
+  .plan .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:4px 14px;border-radius:20px;}
+  .plan h3{color:var(--dark);margin-bottom:6px;}
+  .price{font-size:28px;font-weight:800;color:var(--accent);margin:8px 0 14px;}
+  .price small{font-size:13px;color:#8a94a2;font-weight:400;}
+  .plan ul{list-style:none;font-size:14px;color:#4a5462;}
+  .plan li{padding:5px 0 5px 22px;position:relative;}
+  .plan li:before{content:"✓";position:absolute;left:0;color:#2e9e5b;font-weight:700;}
+  .plan .btn{width:100%;text-align:center;margin-top:16px;padding:12px;}
+
+  table.extras{width:100%;border-collapse:collapse;margin-top:30px;background:#fff;border-radius:10px;overflow:hidden;font-size:14px;}
+  table.extras th{background:var(--dark);color:#fff;text-align:left;padding:10px 14px;}
+  table.extras td{padding:9px 14px;border-bottom:1px solid #eef1f5;}
+  table.extras td:last-child{white-space:nowrap;font-weight:600;color:var(--dark);}
+
+  /* STEPS */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;counter-reset:st;}
+  .step{background:#fff;border-radius:12px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.05);}
+  .step:before{counter-increment:st;content:"" counter(st);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px;}
+  .step b{display:block;color:var(--dark);margin-bottom:4px;}
+  .step p{font-size:13.5px;color:#5a6675;}
+
+  /* CASES */
+  .cases{background:var(--gray);}
+  .case{background:#fff;border-radius:12px;padding:22px;border-left:4px solid var(--accent);}
+  .case b{color:var(--dark);}
+  .case p{font-size:14px;color:#5a6675;margin-top:6px;}
+
+  /* FAQ */
+  details{background:#fff;border:1px solid #e3e8ef;border-radius:10px;margin-bottom:10px;padding:14px 18px;}
+  summary{font-weight:700;color:var(--dark);cursor:pointer;}
+  details p{margin-top:10px;font-size:14.5px;color:#4a5462;}
+
+  /* CTA */
+  .cta{background:linear-gradient(135deg,#16345c,#0f1b2d);color:#fff;text-align:center;}
+  .cta h2{color:#fff;}
+  .cta p{color:#cdd8e6;margin-bottom:24px;}
+  .cta a.tel{color:#4da3ff;font-size:26px;font-weight:800;text-decoration:none;display:block;margin-top:12px;}
+
+  footer{background:var(--dark);color:#8fa0b5;padding:26px 20px;font-size:14px;text-align:center;}
+  footer .logo{color:#fff;}
+
+  @media(max-width:640px){
+    h2{font-size:24px;}
+    .hero h1{font-size:27px;}
+    section{padding:40px 16px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="head">
+    <div class="logo">Камеры<span>74</span></div>
+    <a class="tel" href="tel:+79956792289">📞 +7 995 679-22-89</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Монтаж видеонаблюдения под ключ<br>в Магнитогорске и области</h1>
+      <p class="lead">Замер бесплатно, монтаж за 1 день, гарантия 2 года. Приедем и туда, куда другие монтажники не ездят — частный сектор, СНТ, трасса.</p>
+      <div class="badges">
+        <div class="badge">🚗 Выезд за город</div>
+        <div class="badge">📅 Монтаж за 1 день</div>
+        <div class="badge">🛡 Гарантия 2 года</div>
+        <div class="badge">🛠 Настройка до рабочего состояния</div>
+      </div>
+      <a class="btn" href="#zayavka">Рассчитать стоимость</a>
+    </div>
+    <div class="form-card" id="zayavka">
+      <h3>Заявка на бесплатный замер</h3>
+      <p>Перезвоним в течение 30 минут в рабочее время</p>
+      <form onsubmit="event.preventDefault(); this.innerHTML='<h3 style=&quot;color:#2e9e5b&quot;>✓ Заявка отправлена!</h3><p>Спасибо! Перезвоним вам в ближайшее время.</p>';">
+        <label>Ваше имя</label>
+        <input type="text" required placeholder="Иван">
+        <label>Телефон</label>
+        <input type="tel" required placeholder="+7 ___ ___-__-__">
+        <label>Какой объект?</label>
+        <select>
+          <option>Частный дом / дача</option>
+          <option>Квартира</option>
+          <option>Магазин / офис</option>
+          <option>Склад / СТО</option>
+          <option>Другое</option>
+        </select>
+        <button class="btn" type="submit">Получить расчёт</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="adv">
+  <div class="wrap">
+    <h2>Почему выбирают нас</h2>
+    <p class="sub">Мы не «просто повесим камеру» — мы сдадим систему, которая работает</p>
+    <div class="grid">
+      <div class="card"><div class="ic">📋</div><b>Бесплатный замер</b><p>Приедем, посмотрим объект и назовём точную цену на месте — без «примерно».</p></div>
+      <div class="card"><div class="ic">⚡</div><b>Замер сегодня — монтаж завтра</b><p>Не ждёте бригаду неделями: типовой объект монтируем за один день.</p></div>
+      <div class="card"><div class="ic">🛠</div><b>Настройка под ключ</b><p>Видно будет и днём, и ночью. Настроим запись, приложение на телефоне, обучим пользоваться.</p></div>
+      <div class="card"><div class="ic">🛡</div><b>Гарантия 2 года</b><p>На монтаж и настройку. Оборудование — по гарантии производителя.</p></div>
+      <div class="card"><div class="ic">🚗</div><b>Работаем за городом</b><p>Частный сектор, СНТ, базы и трассы — выезжаем туда, куда другие не ездят.</p></div>
+      <div class="card"><div class="ic">🔔</div><b>Абонентское обслуживание</b><p>Проверка системы, чистка камер, обновления — от 1000 ₽ в месяц.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Цены на монтаж</h2>
+    <p class="sub">Стоимость оборудования зависит от объекта — посчитаем после бесплатного замера</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Wi-Fi-камера</h3>
+        <div class="price">от 2 500 ₽ <small>/ точка</small></div>
+        <ul>
+          <li>Быстрый монтаж — 1–2 часа</li>
+          <li>Без прокладки кабеля</li>
+          <li>Настройка телефона</li>
+          <li>Идеально для квартиры и дачи</li>
+        </ul>
+        <a class="btn btn" href="#zayavka">Заказать</a>
+      </div>
+      <div class="plan hot">
+        <div class="tag">ХИТ</div>
+        <h3>Дом под ключ</h3>
+        <div class="price">от 25 000 ₽</div>
+        <ul>
+          <li>4–8 камер с записью</li>
+          <li>Кабельная прокладка</li>
+          <li>Видеорегистратор + диск</li>
+          <li>Архив 14–30 дней</li>
+          <li>Обучение и гарантия 2 года</li>
+        </ul>
+        <a class="btn" href="#zayavka">Заказать</a>
+      </div>
+      <div class="plan">
+        <h3>Магазин / склад</h3>
+        <div class="price">от 45 000 ₽</div>
+        <ul>
+          <li>6–16 камер</li>
+          <li>Касса, вход, склад</li>
+          <li>Вывод на телефон директора</li>
+          <li>Абонентское обслуживание</li>
+        </ul>
+        <a class="btn" href="#zayavka">Заказать</a>
+      </div>
+    </div>
+
+    <table class="extras">
+      <tr><th>Дополнительно</th><th>Цена</th></tr>
+      <tr><td>Установка видеорегистратора и жёсткого диска</td><td>от 2 500 ₽</td></tr>
+      <tr><td>Прокладка кабеля по фасаду / в гофре</td><td>от 60 ₽ / м</td></tr>
+      <tr><td>Установка домофона с вызовом на телефон</td><td>от 6 000 ₽</td></tr>
+      <tr><td>Настройка удалённого доступа (приложение)</td><td>от 1 000 ₽</td></tr>
+      <tr><td>Абонентское обслуживание</td><td>от 1 000 ₽ / мес</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="cases">
+  <div class="wrap">
+    <h2>Как мы работаем — 5 шагов</h2>
+    <p class="sub">От звонка до рабочей системы — обычно 2–4 дня</p>
+    <div class="steps">
+      <div class="step"><b>Заявка</b><p>Звонок или форма на сайте. Задаём пару вопросов по объекту.</p></div>
+      <div class="step"><b>Замер</b><p>Бесплатный выезд. Смотрим, где нужны камеры, предлагаем варианты.</p></div>
+      <div class="step"><b>Смета</b><p>Точная смета на месте: оборудование + работа. Цены не меняются.</p></div>
+      <div class="step"><b>Монтаж</b><p>Аккуратно: кабель в гофру, крепёж без щелей, всё покажем и обучим.</p></div>
+      <div class="step"><b>Гарантия</b><p>2 года на работу. Через месяц позвоним — спросим, всё ли в порядке.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Примеры работ</h2>
+    <p class="sub">Типовые объекты, которые мы делаем</p>
+    <div class="grid">
+      <div class="card case"><b>Частный дом, 6 камер</b><p>Въезд, двор, калитка, техвход. Просмотр с телефона, архив 30 дней.</p></div>
+      <div class="card case"><b>Магазин у дома, 8 камер</b><p>Зал, касса, склад, вход. Владелец видит выручку-зону с телефона из любой точки.</p></div>
+      <div class="card case"><b>СТО, 10 камер</b><p>Боксы, въезд, касса. Камеры с ночной съёмкой и записью звука в зоне кассы.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cases">
+  <div class="wrap">
+    <h2>Частые вопросы</h2>
+    <div style="margin-top:20px;">
+      <details open><summary>Ночью камера что-нибудь видит?</summary><p>Да. Ставим камеры с инфракрасной подсветкой — в темноте картинка чёрно-белая, но номер машины у въезда и лицо человека различимы. На замере покажем примеры записи.</p></details>
+      <details><summary>Нужно ли отключать электричество на время монтажа?</summary><p>Коротко — да, на подключение питания регистратора (15–30 минут). Всё оборудование для этого готовим заранее, чтобы отключение было минимальным.</p></details>
+      <details><summary>А если камера сломается?</summary><p>В течение 2 лет меняем или ремонтируем за свой счёт — если проблема в монтаже и настройке. Если брак оборудования — решаем вопрос с поставщиком, вам не придётся этим заниматься.</p></details>
+      <details><summary>Можно потом добавить ещё камеры?</summary><p>Да, если регистратор рассчитан на большее число каналов. На замере сразу предложим вариант «с запасом», чтобы потом не переделывать.</p></details>
+      <details><summary>Сколько хранится запись?</summary><p>Стандартно 14–30 дней в зависимости от объёма диска и количества камер. Настроят так, чтобы старые записи автоматически перезаписывались.</p></details>
+      <details><summary>Выезжаете за город?</summary><p>Да, работаем по Магнитогорску и области. Для объектов за городом замер тоже бесплатный — это наше преимущество.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Запишитесь на бесплатный замер</h2>
+    <p>Приедем, посмотрим объект и назовём точную цену — ни к чему не обязывает</p>
+    <a class="btn btn-outline" href="#zayavka">Оставить заявку</a>
+    <a class="tel" href="tel:+79956792289">📞 +7 995 679-22-89</a>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">Камеры<span style="color:#4da3ff">74</span></div>
+  <p style="margin-top:8px;">Монтаж видеонаблюдения • Магнитогорск и Челябинская область</p>
+  <p style="margin-top:4px;">Телефон: <a href="tel:+79956792289" style="color:#8fa0b5;">+7 995 679-22-89</a></p>
+</footer>
+
+</body>
+</html>
